@@ -1,0 +1,30 @@
+{
+ "id": "demo-bio101",
+ "name": "Demo: Biology 101",
+ "items": [
+  {
+   "id": "demo-l1",
+   "title": "Lecture 1 - Photosynthesis",
+   "file": "Lecture1_Photosynthesis.pptx",
+   "topic": "Photosynthesis",
+   "week": 1,
+   "due_in_days": null
+  },
+  {
+   "id": "demo-l2",
+   "title": "Lecture 2 - Cellular Respiration",
+   "file": "Lecture2_Cellular_Respiration.docx",
+   "topic": "Cellular Respiration",
+   "week": 2,
+   "due_in_days": 4
+  },
+  {
+   "id": "demo-l3",
+   "title": "Lecture 3 - Enzymes",
+   "file": "Lecture3_Enzymes.txt",
+   "topic": "Enzymes",
+   "week": 3,
+   "due_in_days": null
+  }
+ ]
+}

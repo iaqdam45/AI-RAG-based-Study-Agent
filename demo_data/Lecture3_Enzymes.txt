@@ -1,0 +1,11 @@
+Enzymes: Biological Catalysts
+
+Enzymes are proteins that speed up chemical reactions by lowering the activation energy. They are not used up in the reaction. Each enzyme has an active site whose shape fits a specific substrate (lock-and-key model); the induced-fit model says the active site changes shape slightly when the substrate binds.
+
+Factors affecting enzyme activity: temperature, pH and substrate concentration. Each enzyme has an optimum temperature and pH. Above the optimum temperature the enzyme denatures: its shape changes and the active site no longer fits the substrate. Denaturation is usually irreversible. Low temperature does not denature enzymes; it only slows molecular movement.
+
+Substrate concentration: as substrate concentration increases the rate rises, then levels off at a maximum rate (Vmax) when all active sites are saturated.
+
+Inhibitors: competitive inhibitors resemble the substrate and block the active site; their effect can be reduced by adding more substrate. Non-competitive inhibitors bind elsewhere (an allosteric site), change the active site shape, and cannot be overcome by adding more substrate.
+
+Common mistakes: saying enzymes are alive (they are molecules, not living); saying enzymes are killed by heat (they are denatured); saying enzymes provide energy for the reaction (they lower activation energy and do not supply energy).
