@@ -3,10 +3,9 @@
 A 2-agent study assistant (Tutor + Coach) that reads your Google Classroom lectures, makes cited notes and quizzes, grades you, remembers your mistakes and plans what to study next. Powered by the Gemini API with RAG over your own lecture material.
 
 ## Run the .exe
-1. Unzip `StudyPilot_Windows.zip` anywhere (keep the folder together).
-2. Double-click `StudyPilot\StudyPilot.exe`. A console window opens and your browser opens the app (keep the console open; close it to quit).
-3. First run: open **Settings**, paste your Gemini API key (get one free at https://aistudio.google.com/apikey) and click Save. It is stored in `.env` next to the .exe.
-4. Open **Connect & Sync**. Demo mode loads a sample Biology course so you can try everything with no Google account.
+1. Double-click `StudyPilot\StudyPilot.exe`. A console window opens and your browser opens the app (keep the console open; close it to quit).
+2. First run: open **Settings**, paste your Gemini API key (get one free at https://aistudio.google.com/apikey) and click Save. It is stored in `.env` next to the .exe.
+3. Open **Connect & Sync**. Demo mode loads a sample Biology course so you can try everything with no Google account.
 
 ## Google Classroom (optional)
 - Put your Google OAuth *desktop* client file named `credentials.json` **in the same folder as StudyPilot.exe**.
